@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { caseStudies } from '../src/content/projects.js';
 import { ui, GITHUB, TELEGRAM, PONISHA, PHOTO_LARGE } from '../src/content/site.js';
 
-const SITE = 'https://amirhoseinesnaasharan.github.io';
+const SITE = 'https://amir-esn.github.io';
 const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'";
 const dist = new URL('../dist/', import.meta.url);
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
